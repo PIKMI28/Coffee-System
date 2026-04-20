@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Эспрессо",
+    "price": 150,
+    "cost": 50,
+    "category": "кофе",
+    "image": "☕",
+    "image_path": ""
+  },
+  {
+    "id": 2,
+    "name": "Капучино",
+    "price": 200,
+    "cost": 70,
+    "category": "кофе",
+    "image": "☕",
+    "image_path": ""
+  },
+  {
+    "id": 3,
+    "name": "Латте",
+    "price": 220,
+    "cost": 80,
+    "category": "кофе",
+    "image": "☕",
+    "image_path": ""
+  },
+  {
+    "id": 4,
+    "name": "Чизкейк",
+    "price": 250,
+    "cost": 100,
+    "category": "десерт",
+    "image": "🧀",
+    "image_path": ""
+  },
+  {
+    "id": 5,
+    "name": "Эклер",
+    "price": 180,
+    "cost": 60,
+    "category": "десерт",
+    "image": "🍰",
+    "image_path": "C:/Users/User/source/repos/Coffee/Coffee/images/Ecler.jpg"
+  }
+]

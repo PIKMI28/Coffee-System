@@ -1,0 +1,120 @@
+[
+  {
+    "product_id": 1,
+    "ingredients": [
+      {
+        "ing_id": 1,
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "product_id": 2,
+    "ingredients": [
+      {
+        "ing_id": 1,
+        "amount": 20
+      },
+      {
+        "ing_id": 2,
+        "amount": 100
+      }
+    ]
+  },
+  {
+    "product_id": 3,
+    "ingredients": [
+      {
+        "ing_id": 1,
+        "amount": 20
+      },
+      {
+        "ing_id": 2,
+        "amount": 200
+      }
+    ]
+  },
+  {
+    "product_id": 4,
+    "ingredients": [
+      {
+        "ing_id": 4,
+        "amount": 150
+      }
+    ]
+  },
+  {
+    "product_id": 5,
+    "ingredients": [
+      {
+        "ing_id": 4,
+        "amount": 100
+      }
+    ]
+  },
+  {
+    "product_id": 7,
+    "ingredients": [
+      {
+        "ing_id": 2,
+        "amount": 30
+      },
+      {
+        "ing_id": 3,
+        "amount": 500
+      },
+      {
+        "ing_id": 5,
+        "amount": 1
+      }
+    ]
+  },
+  {
+    "product_id": 6,
+    "ingredients": [
+      {
+        "ing_id": 6,
+        "amount": 300
+      }
+    ]
+  },
+  {
+    "product_id": 8,
+    "ingredients": [
+      {
+        "ing_id": 3,
+        "amount": 150
+      },
+      {
+        "ing_id": 5,
+        "amount": 1
+      }
+    ]
+  },
+  {
+    "product_id": 9,
+    "ingredients": [
+      {
+        "ing_id": 3,
+        "amount": 500
+      },
+      {
+        "ing_id": 5,
+        "amount": 2
+      }
+    ]
+  },
+  {
+    "product_id": 10,
+    "ingredients": [
+      {
+        "ing_id": 3,
+        "amount": 300
+      },
+      {
+        "ing_id": 5,
+        "amount": 1
+      }
+    ]
+  }
+]
